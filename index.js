@@ -5,7 +5,7 @@ import { createSearch, order } from './core.js'
 import { engines as keyed } from './keyed.js'
 import { engines as free } from './public.js'
 import { keenable } from './keenable.js'
-export const name = 'search-fallback'
+export const name = 'dsh-omp-search'
 export const inject = ['tools']
 const str = {type:'string', required:true}, num = {type:'number',required:true}
 const rows = properties => ({type:'array',required:true,items:{type:'object',additionalProperties:false,properties}})

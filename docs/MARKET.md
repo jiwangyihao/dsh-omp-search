@@ -1,6 +1,6 @@
 # 插件分发与目录收录
 
-**状态（2026-12-27）：[GitHub 源码仓库](https://github.com/jiwangyihao/dsh-search-fallback)已公开。本项目尚未发布 npm 包、未向商店投稿、未上架。** npm 上的无作用域包 `dsh-search-fallback` 由 `jipika` 发布，非本项目。请勿安装或引用该包。待确认 npm 作用域与发布授权后，再更新包清单及以下投稿草案。
+**状态：[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) 源码已公开，0.1.0 等待 npm 发布授权，尚未投稿或上架。**
 
 ## DSH Go 社区市场
 
@@ -13,14 +13,14 @@
 
 ### 发布后：只在市场仓提交一个文件
 
-1. 将 `PACKAGE` 设为已获授权并发布的完整作用域包名，`VERSION` 设为精确版本。运行 `npm view "${PACKAGE:?}@${VERSION:?}" name version repository.url gitHead dist.integrity --json --registry=https://registry.npmjs.org/`。核对包名、版本、源码仓库 `jiwangyihao/dsh-search-fallback`、发布提交和发布 tarball 的 SHA-512 完整性。未同步或无法核实时停止，不改用同名包或浮动版本。
-2. Fork 市场仓，按实际包名新增 `plugins/@scope__package.json`（将 `/` 替换为 `__`）。下列 `@scope/package` 仅为占位符，投稿前须替换为核验过的包名与版本。
+1. 运行 `npm view dsh-omp-search@0.1.0 name version repository.url gitHead dist.integrity --json --registry=https://registry.npmjs.org/`。核对包名、版本、源码仓库 `jiwangyihao/dsh-omp-search`、发布提交和发布 tarball 的 SHA-512 完整性；无法核实时停止。
+2. Fork 市场仓，新增 `plugins/dsh-omp-search.json`。下列草案仅在核验 npm 发布产物后使用。
 
 ```json
 {
-  "name": "@scope/package",
+  "name": "dsh-omp-search",
   "version": "0.1.0",
-  "title": { "en": "Search fallback", "zh": "搜索回退" },
+  "title": { "en": "DSH OMP Search", "zh": "DSH OMP 多源搜索" },
   "summary": { "en": "Search the public web with bounded fallback across providers.", "zh": "在多个来源之间按有限次数回退，搜索公开网页。" },
   "category": "search",
   "tags": ["web-search"]
@@ -28,7 +28,7 @@
 ```
 
 3. 对照 [JSON Schema](https://github.com/ccch1mneyyy/dsh-go-market/blob/main/schema/plugin.schema.json) 和 [分类表](https://github.com/ccch1mneyyy/dsh-go-market/blob/main/schema/taxonomy.json)：前五项必填，标题与摘要均须含非空 `en`，语言键小写，受控标签最多四个且不重复。不得自填 `tier`、`risk`、`integrity`、`platforms` 或 `dshGo`。
-4. 在已准备好依赖的市场仓运行 `node scripts/check.mjs plugins/@scope__package.json`。这是联网检查：核对 npm 压缩包 SHA-512、实际包清单、补丁、OSI 许可和安全公告。压缩或展开超过 50 MiB、命中高危或严重公告等会拒收；网络访问会被标记，不等于拒收或安全背书。
+4. 在已准备好依赖的市场仓运行 `node scripts/check.mjs plugins/dsh-omp-search.json`。这是联网检查：核对 npm 压缩包 SHA-512、实际包清单、补丁、OSI 许可和安全公告。压缩或展开超过 50 MiB、命中高危或严重公告等会拒收；网络访问会被标记，不等于拒收或安全背书。
 5. 向市场仓 `main` 发单文件 PR，查看 [检查工作流](https://github.com/ccch1mneyyy/dsh-go-market/blob/main/.github/workflows/check.yml) 的 `market/catalog` 结果。按当前规则合格投稿自动 squash 合并。同步后在 [线上索引](https://dl.chimneys.ai/market/index.json) 核对包名、版本，并查看 [静态报告](https://ccch1mneyyy.github.io/dsh-go-market/audit.json)。升级时修改原条目的版本，不追加历史条目。
 
 ## DeepSeek Harness 官方机制

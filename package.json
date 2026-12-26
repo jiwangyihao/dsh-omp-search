@@ -1,5 +1,7 @@
 {
-  "name": "dsh-search-fallback",
+  "name": "dsh-omp-search",
+  "repository": {"type":"git","url":"git+https://github.com/jiwangyihao/dsh-omp-search.git"},
+  "homepage": "https://github.com/jiwangyihao/dsh-omp-search#readme",
   "version": "0.1.0",
   "license": "MPL-2.0",
   "description": "Seven-source public web search with bounded fallback for DSH",

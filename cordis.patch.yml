@@ -1,3 +1,3 @@
 - insert:
-    - id: search-fallback
-      name: dsh-search-fallback
+    - id: dsh-omp-search
+      name: dsh-omp-search

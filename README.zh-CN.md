@@ -1,8 +1,8 @@
-# DSH 多源回退搜索
+# DSH OMP 多源搜索 · `dsh-omp-search`
 
 [English](README.md) · MPL-2.0 · 0.1.0 源码预览
 
-> **请仅从[本仓库](https://github.com/jiwangyihao/dsh-search-fallback)安装。** 本项目尚未发布 npm 包。npm 上由 `jipika` 发布的无作用域同名包 `dsh-search-fallback` 非本项目，请勿误装。
+> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) 尚未发布至 npm。** 目前请从本仓库安装。本项目致敬 OMP 的搜索回退设计，是独立实现的 DSH 插件。
 
 ## 安装
 

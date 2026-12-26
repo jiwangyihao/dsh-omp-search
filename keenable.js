@@ -2,7 +2,7 @@ export const keenable = {
   async search({query, signal, limit, fetch, key}) {
     const res = await fetch('https://api.keenable.ai/v1/search' + (key ? '' : '/public'), {
       method: 'POST', redirect: 'error', signal,
-      headers: {'content-type':'application/json','x-keenable-title':'dsh-search-fallback',
+      headers: {'content-type':'application/json','x-keenable-title':'dsh-omp-search',
         ...(key ? {'x-api-key':key} : {})},
       body: JSON.stringify({query, max_results:limit, snippet_max_length:600}),
     })
