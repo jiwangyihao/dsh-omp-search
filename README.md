@@ -1,6 +1,8 @@
 # DSH Search Fallback
 
-[简体中文](README.zh-CN.md) · MPL-2.0 · 0.1.0 local preview, not published.
+[简体中文](README.zh-CN.md) · MPL-2.0 · 0.1.0 source preview
+
+> **Install from [this repository](https://github.com/jiwangyihao/dsh-search-fallback) only.** This project has not published an npm package. The unscoped npm package `dsh-search-fallback` published by `jipika` is a different project. Do not install it for this plugin.
 
 ## Install
 

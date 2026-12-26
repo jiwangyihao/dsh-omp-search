@@ -1,6 +1,8 @@
 # DSH 多源回退搜索
 
-[English](README.md) · MPL-2.0 · 0.1.0 本地预览，未公开发布。
+[English](README.md) · MPL-2.0 · 0.1.0 源码预览
+
+> **请仅从[本仓库](https://github.com/jiwangyihao/dsh-search-fallback)安装。** 本项目尚未发布 npm 包。npm 上由 `jipika` 发布的无作用域同名包 `dsh-search-fallback` 非本项目，请勿误装。
 
 ## 安装
 
