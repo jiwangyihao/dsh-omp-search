@@ -1,0 +1,36 @@
+{
+  "name": "dsh-search-fallback",
+  "version": "0.1.0",
+  "license": "MPL-2.0",
+  "description": "Seven-source public web search with bounded fallback for DSH",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "peerDependencies": {"@deepseek-ai/dsh-tools": "^0.3.0-rc.4"},
+  "files": [
+    "docs/MARKET.md",
+    "*.js",
+    "locale",
+    "icon.svg",
+    "vendor",
+    "cordis.patch.yml",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:live": "node test/live.mjs"
+  }
+}
