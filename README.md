@@ -2,7 +2,9 @@
 
 [简体中文](README.zh-CN.md) · MPL-2.0 · 0.1.0 source preview
 
-> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) is not yet on npm.** Install from this repository. This independent DSH plugin takes inspiration from OMP’s search fallback design.
+> This independently developed plugin draws on OMP’s search fallback implementation. **It is not an official OMP product.**
+
+> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) is not yet on npm.** Install from this repository.
 
 ## Install
 

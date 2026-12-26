@@ -2,7 +2,9 @@
 
 [English](README.md) · MPL-2.0 · 0.1.0 源码预览
 
-> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) 尚未发布至 npm。** 目前请从本仓库安装。本项目致敬 OMP 的搜索回退设计，是独立实现的 DSH 插件。
+> 本插件参考 OMP 的搜索回退实现独立开发，**非 OMP 官方出品**。
+
+> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) 尚未发布至 npm。** 目前请从本仓库安装。
 
 ## 安装
 
