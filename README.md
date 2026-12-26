@@ -1,10 +1,10 @@
 # DSH OMP Search · `dsh-omp-search`
 
-[简体中文](README.zh-CN.md) · MPL-2.0 · 0.1.0 source preview
+[简体中文](README.zh-CN.md) · MPL-2.0 · 0.1.0
 
 > This independently developed plugin draws on OMP’s search fallback implementation. **It is not an official OMP product.**
 
-> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) is not yet on npm.** Install from this repository.
+> In DSH → Plugins → Add plugin, enter `dsh-omp-search@0.1.0`. Check that the [npm package](https://www.npmjs.com/package/dsh-omp-search/v/0.1.0) links to [this repository](https://github.com/jiwangyihao/dsh-omp-search).
 
 ## Install
 

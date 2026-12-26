@@ -1,10 +1,10 @@
 # DSH OMP 多源搜索 · `dsh-omp-search`
 
-[English](README.md) · MPL-2.0 · 0.1.0 源码预览
+[English](README.md) · MPL-2.0 · 0.1.0
 
 > 本插件参考 OMP 的搜索回退实现独立开发，**非 OMP 官方出品**。
 
-> **[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) 尚未发布至 npm。** 目前请从本仓库安装。
+> 在 DSH「插件 → 添加插件」中输入 `dsh-omp-search@0.1.0`。请核对 [npm 包](https://www.npmjs.com/package/dsh-omp-search/v/0.1.0)指向[本仓库](https://github.com/jiwangyihao/dsh-omp-search)。
 
 ## 安装
 

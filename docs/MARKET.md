@@ -1,6 +1,6 @@
 # 插件分发与目录收录
 
-**状态：[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) 源码已公开，0.1.0 等待 npm 发布授权，尚未投稿或上架。**
+**项目：[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) · 发行版本 `0.1.0`。** 以仓库最新版本文档及公开注册表为准。
 
 ## DSH Go 社区市场
 
