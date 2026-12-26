@@ -14,7 +14,7 @@ search_fallback({query: "Node.js releases site:nodejs.org"})。只提交公开�
 
 默认 parallel → exa → public → firecrawl → keenable → startpage → duckduckgo。可用宿主环境 DSH_SEARCH_ORDER=exa,keenable 或配置 priority 数组调整。只从宿主环境取 PARALLEL_API_KEY、EXA_API_KEY、FIRECRAWL_API_KEY，可选 KEENABLE_API_KEY。不要把凭据写入提示词或仓库。
 
-public 并发查询 Startpage、Google、DuckDuckGo、Ecosia、Mojeek，按排名交错合并、去重；同次已试引擎不重复访问。缺密钥、超时（timeoutMs 默认 4500）、失败、空结果及域外结果自动回退；429 仅冷却对应引擎（cooldownMs 默认 60000 或 Retry-After）。取消即停。
+public 并发查询 Startpage、Google、DuckDuckGo、Ecosia、Mojeek，按排名交错合并、去重；同次已试引擎不重复访问。缺密钥、超时（timeoutMs 默认 4500）、失败、空结果及域外结果自动回退；429 仅冷却对应引擎（cooldownMs 默认 60000 或 Retry-After）。取消即停。 公共 HTML 引擎失败或超时后在当前进程内单独冷却 30 秒；正常空结果、域外结果及用户取消不触发冷却。
 
 ## 输出与进度
 

@@ -14,7 +14,7 @@ Call search_fallback({query: "Node.js releases site:nodejs.org"}). Only send pub
 
 Default: parallel → exa → public → firecrawl → keenable → startpage → duckduckgo. Set DSH_SEARCH_ORDER=exa,keenable or a priority array in plugin config. Host environment only: PARALLEL_API_KEY, EXA_API_KEY, FIRECRAWL_API_KEY, optional KEENABLE_API_KEY. Do not put credentials in prompts or the repository.
 
-public fans out to Startpage, Google, DuckDuckGo, Ecosia and Mojeek, interleaves by rank and deduplicates URLs. Engines already tried are not requested twice. HTML challenges and unsupported markup can make these paths unavailable. Missing keys, errors, timeouts (timeoutMs: 4500), empty and out-of-scope responses fall through. HTTP 429 cools only that engine (cooldownMs: 60000 or Retry-After). Cancellation stops the chain.
+public fans out to Startpage, Google, DuckDuckGo, Ecosia and Mojeek, interleaves by rank and deduplicates URLs. Engines already tried are not requested twice. HTML challenges and unsupported markup can make these paths unavailable. Missing keys, errors, timeouts (timeoutMs: 4500), empty and out-of-scope responses fall through. HTTP 429 cools only that engine (cooldownMs: 60000 or Retry-After). Cancellation stops the chain. Public HTML engines that fail or time out are skipped for 30 seconds in this process. Empty results, scope misses and caller cancellation do not start cooldown.
 
 ## Output and checks
 

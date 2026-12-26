@@ -1,5 +1,6 @@
 export const order = ['parallel','exa','public','firecrawl','keenable','startpage','duckduckgo']
 const group = ['startpage','google','duckduckgo','ecosia','mojeek']
+const publicFailureMs = 30_000
 function scopeOf(query) {
   return [...query.matchAll(/(?:^|\s)site:([^\s]+)/gi)].map(m => {
     const url = new URL('https://' + m[1])
@@ -52,12 +53,14 @@ export function createSearch(engines, {priority=order, timeoutMs=4500, cooldownM
         return done(hits.length ? 'hit' : rows.length ? 'outside_scope' : 'empty',hits)
       } catch (e) {
         signal?.throwIfAborted()
-        if (stop.signal.aborted) return done('timeout')
         if (e?.status === 429) {
           const delay = Number.isFinite(e.retryAfterMs) && e.retryAfterMs > 0 ? e.retryAfterMs : cooldownMs
           until.set(engine,Math.max(until.get(engine)||0,now()+delay))
           return done('rate_limited')
         }
+        // Do not penalize healthy siblings, legitimate empty results or caller cancellation.
+        if (group.includes(engine)) until.set(engine,Math.max(until.get(engine)||0,now()+publicFailureMs))
+        if (stop.signal.aborted || e?.name === 'TimeoutError') return done('timeout')
         return done(Number.isInteger(e?.status) && e.status>=400 && e.status<600 ? `http_${e.status}` : 'failed')
       } finally { clearTimeout(timer); signal?.removeEventListener('abort',abort) }
     }
