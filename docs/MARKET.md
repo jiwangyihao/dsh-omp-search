@@ -1,6 +1,13 @@
 # 插件分发与目录收录
 
-**项目：[dsh-omp-search](https://github.com/jiwangyihao/dsh-omp-search) · 发行版本 `0.1.0`。** 以仓库最新版本文档及公开注册表为准。
+**[dsh-omp-search@0.1.0](https://www.npmjs.com/package/dsh-omp-search/v/0.1.0) 已发布到 npm。** DSH Go 社区市场已提交[单文件 PR #963](https://github.com/ccch1mneyyy/dsh-go-market/pull/963)，实际收录以线上索引为准。
+
+### 0.1.0 发布核验
+
+- [发布提交](https://github.com/jiwangyihao/dsh-omp-search/commit/38c650dbc00a47595aabcc037a206367004f59ff)：`38c650dbc00a47595aabcc037a206367004f59ff`。
+- [官方 tarball](https://registry.npmjs.org/dsh-omp-search/-/dsh-omp-search-0.1.0.tgz) 与本地发布包字节一致，16 个文件与发布提交逐一比对通过；隔离安装后成功注册 `search_fallback`。
+- `dist.shasum`：`c6d8fa3732c960d573e907e34fdd7efdc8696ac0`
+- `dist.integrity`：`sha512-BUGcMZiqr4z4i1qBGZVxCu5ObosnXQh/Qua+cj2GTuWp0rjragQnSxfQiW4PRZ+ekMxl8HuSIooVjIwh0agqmg==`
 
 ## DSH Go 社区市场
 
@@ -14,7 +21,7 @@
 ### 发布后：只在市场仓提交一个文件
 
 1. 运行 `npm view dsh-omp-search@0.1.0 name version repository.url gitHead dist.integrity --json --registry=https://registry.npmjs.org/`。核对包名、版本、源码仓库 `jiwangyihao/dsh-omp-search`、发布提交和发布 tarball 的 SHA-512 完整性；无法核实时停止。
-2. Fork 市场仓，新增 `plugins/dsh-omp-search.json`。下列草案仅在核验 npm 发布产物后使用。
+2. Fork 市场仓，新增 `plugins/dsh-omp-search.json`。以下是 0.1.0 已提交的条目内容。
 
 ```json
 {
