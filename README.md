@@ -8,6 +8,14 @@
 
 ## Install
 
+```sh
+dsh plugin --profile web add dsh-omp-search@0.1.0
+```
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+
 Node >=22.22 and a DSH host providing @deepseek-ai/dsh-tools (tested with 0.3.0-rc.4). In Plugins → Add plugin choose this checkout. For a local checkout install the peer dependency with npm install --ignore-scripts before loading. Disable the bundle to roll back. No daemon or browser required.
 
 ## Usage

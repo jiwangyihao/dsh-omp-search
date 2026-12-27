@@ -8,6 +8,12 @@
 
 ## 安装
 
+```sh
+dsh plugin --profile web add dsh-omp-search@0.1.0
+```
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 Node 22.22+，DSH 宿主提供 @deepseek-ai/dsh-tools（实测 0.3.0-rc.4）。本地源码可先运行 npm install --ignore-scripts 安装同级依赖，再从插件 → 添加插件选择仓库目录。停用本插件即可回退，无需常驻服务。
 
 ## 调用与隐私
